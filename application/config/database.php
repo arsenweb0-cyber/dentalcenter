@@ -73,34 +73,14 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 $active_group = 'default';
 $query_builder = TRUE;
 
-// $db['default'] = array(
-// 	'dsn'	=> '',
-// 	'hostname' => 'localhost',
-// 	'username' => 'root',
-// 	'password' => '',
-// 	'database' => 'healteeth',
-// 	'dbdriver' => 'mysqli',
-// 	'dbprefix' => '',
-// 	'pconnect' => FALSE,
-// 	'db_debug' => (ENVIRONMENT !== 'production'),
-// 	'cache_on' => FALSE,
-// 	'cachedir' => '',
-// 	'char_set' => 'utf8',
-// 	'dbcollat' => 'utf8_general_ci',
-// 	'swap_pre' => '',
-// 	'encrypt' => FALSE,
-// 	'compress' => FALSE,
-// 	'stricton' => FALSE,
-// 	'failover' => array(),
-// 	'save_queries' => TRUE
-// );
+$deploy = require APPPATH . 'config/deploy.php';
 
 $db['default'] = array(
 	'dsn'	=> '',
-	'hostname' => 'mysql.dentalcentercuernavaca.com',
-	'username' => 'healteeth_userdb',
-	'password' => 'jzXbW4LRRSTV9Rs#2021',
-	'database' => 'dentalcentercuernavaca_dbfinal',
+	'hostname' => 'localhost',
+	'username' => $deploy['db_user'],
+	'password' => $deploy['db_password'],
+	'database' => $deploy['db_name'],
 	'dbdriver' => 'mysqli',
 	'dbprefix' => '',
 	'pconnect' => FALSE,

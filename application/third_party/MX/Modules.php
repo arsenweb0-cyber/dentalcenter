@@ -80,7 +80,15 @@ class Modules
 	/** Load a module controller **/
 	public static function load($module) 
 	{
-		(is_array($module)) ? list($module, $params) = each($module) : $params = NULL;	
+		$params = NULL;
+		if (is_array($module))
+		{
+			foreach ($module as $name => $params)
+			{
+				$module = $name;
+				break;
+			}
+		}
 		
 		/* get the requested controller class name */
 		$alias = strtolower(basename($module));

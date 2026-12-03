@@ -61,8 +61,8 @@ class Process extends CI_Controller {
 			'protocol'  => 'smtp',
 			'smtp_host' => 'ssl://smtp.googlemail.com',
 			'smtp_port' => 465,
-			'smtp_user' => 'cesar@nodo5.com',
-			'smtp_pass' => 'Cmp581037',
+			'smtp_user' => getenv('DENTAL_SMTP_USER') ?: '',
+			'smtp_pass' => getenv('DENTAL_SMTP_PASSWORD') ?: '',
 			'mailtype'  => 'html',
 			'charset'   => 'utf-8',
 			'wordwrap' => TRUE

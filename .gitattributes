@@ -1,0 +1,13 @@
+/application/cache/ci_session* export-ignore
+/application/logs/log-* export-ignore
+/at/application/cache/ci_session* export-ignore
+/at/application/logs/log-* export-ignore
+/mails export-ignore
+/info.php export-ignore
+*.phpBK* export-ignore
+*.phpBk* export-ignore
+*.phpbk* export-ignore
+*.phpBACK* export-ignore
+*.php_ export-ignore
+*.phpOLDNueva export-ignore
+*.phps export-ignore
